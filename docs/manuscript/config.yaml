@@ -1,0 +1,33 @@
+{
+  "paper": {
+    "title": "Public Repository Baseline for Bots",
+    "subtitle": "A dated inventory and evidence boundary"
+  },
+  "authors": [
+    {
+      "name": "Active Inference Institute"
+    }
+  ],
+  "publication": {
+    "repository_url": "https://github.com/ActiveInferenceInstitute/Bots",
+    "release_status": "unreleased"
+  },
+  "metadata": {
+    "language": "en"
+  },
+  "keywords": [
+    "repository inventory",
+    "provenance",
+    "research software"
+  ],
+  "manuscript_dir": "docs/manuscript",
+  "render": {
+    "formats": {
+      "pdf": true,
+      "html": false,
+      "slides": false,
+      "docx": false,
+      "epub": false
+    }
+  }
+}
